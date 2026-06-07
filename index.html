@@ -27,8 +27,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Inter:300,400,500,700&display=swap">
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Zhi+Mang+Xing&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Red+Hat+Mono:wght@400;500;700&family=Playfair+Display:wght@400;500;600;700&family=Zhi+Mang+Xing&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/main.css">
 </head>
 
@@ -363,11 +362,12 @@
     /* 工具类(原由 MDB 提供,移除 MDB CSS 后自备) */
     .mb-2 { margin-bottom: .5rem; }
     /* 姓名与简介之间增加间距 */
-    .post-header { margin-bottom: 1.75rem; }
+    .post-header { margin-bottom: 3.5rem; text-align: center; }
     /* PDF / 论文链接按钮:独立放在每篇最右列,贴齐横线最右端 */
     .publications .pub-links { margin: 0; text-align: right; }
     .publications .pub-links a.btn {
       white-space: nowrap;
+      font-family: "Red Hat Mono", ui-monospace, monospace;
       margin: 0 !important;                 /* 去掉 MDB 自带外边距,贴到内容区右缘 */
       color: var(--global-text-color);
       border: 1px solid var(--global-text-color);   /* 找回边框 */
@@ -384,6 +384,7 @@
     /* 左侧年份框:改用与右侧按钮一致的描边样式(透明底/深色边框/深色字) */
     .publications ol.bibliography li .abbr abbr.badge {
       background-color: transparent !important;
+      font-family: "Red Hat Mono", ui-monospace, monospace;
       color: var(--global-text-color) !important;
       border: 1px solid var(--global-text-color) !important;
       border-radius: .25rem;
@@ -399,7 +400,7 @@
     /* 小节标题(News / Working Experience / Education Experience 等)字体与姓名一致 */
     .post h2 { font-family: "Playfair Display", Georgia, serif !important; }
     /* 三个表里的年份/日期:字体与姓名一致,且不加粗 */
-    .news table th { font-family: "Playfair Display", Georgia, serif !important; font-weight: 400 !important; }
+    .news table th { font-family: "Red Hat Mono", ui-monospace, monospace !important; font-weight: 400 !important; font-size: .9rem; }
     /* Working / Education 条目行间距减半(.table-sm 默认 .3rem → .15rem) */
     .news.exp table td, .news.exp table th { padding-top: .15rem; padding-bottom: .15rem; }
     /* Working Experience 公司名:字体与姓名一致,加粗 */
